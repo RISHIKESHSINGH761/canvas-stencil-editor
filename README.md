@@ -24,7 +24,7 @@ A React-based image editor using Fabric.js and Redux that allows users to upload
 1. Clone the repository
 2. Install dependencies:
    
-   npm install
+   npm installl
    
 3. Start the development server:
    
